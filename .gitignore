@@ -1,0 +1,66 @@
+# Core LaTeX auxiliary & build files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+
+# Intermediate documents
+*.dvi
+*.xdv
+*-converted-to.*
+
+# Generated if empty
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+
+# Bibliography & index
+*.idx
+*.ilg
+*.ind
+*.ist
+*.gls
+*.glo
+*.glg
+*.acn
+*.acr
+*.alg
+*.glsdefs
+
+# latexmk & editors / SyncTeX
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+*.bak
+
+# Beamer
+*.nav
+*.pre
+*.snm
+*.vrb
+
+# Packages (minted, hyperref, listings, etc.)
+_minted*
+*.pyg
+*.lol
+*.loe
+*.thm
+*.brf
+*.tdo
+
+# Keep compiled PDFs
+!*.pdf
