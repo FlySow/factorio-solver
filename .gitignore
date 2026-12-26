@@ -64,3 +64,11 @@ _minted*
 
 # Keep compiled PDFs
 !*.pdf
+
+# Python & virtual environments
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]

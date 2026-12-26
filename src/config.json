@@ -1,0 +1,11 @@
+{
+    "ores": [
+        "coal",
+        "iron",
+        "copper"
+    ],
+    "items": [
+        "copper_ingot",
+        "iron_ingot"
+    ]
+}
